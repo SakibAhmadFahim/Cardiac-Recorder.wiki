@@ -1,6 +1,6 @@
 ## Sakib Ahmad Fahim
 
-*  Contributed to the UI Design
+* Contributed to the UI Design
 
 * Created UML Class Diagram
 
