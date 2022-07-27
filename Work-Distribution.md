@@ -1,4 +1,4 @@
-# Sakib Ahmad Fahim
+## Sakib Ahmad Fahim
 
 *  Contributed to the UI Design
 
@@ -32,7 +32,7 @@
 
 * Has created, edited and merged final app demonstration video, testing videoes
 
-# Rashedul Ghani
+## Rashedul Ghani
 
 * Created project on android studio
 
