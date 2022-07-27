@@ -1,12 +1,13 @@
 # Welcome to the CardiacRecorder wiki!
 
 ## Team Member:
-1. [Sakib Ahmad Fahim (Roll - 1807096)](https://github.com/SakibAhmadFahim)
-2. [Md. Rashedul Ghani (Roll - 1807091)](https://github.com/EDkinGG)
+1. [Md. Rashedul Ghani (Roll - 1807091)](https://github.com/EDkinGG)
+2. [Sakib Ahmad Fahim (Roll - 1807096)](https://github.com/SakibAhmadFahim)
+
 
 ## Project Parts
 
-1. [Work Distribution](https://github.com/SakibAhmadFahim/CardiacRecorder/wiki/Work-Distribution)
+* [Work Distribution](https://github.com/SakibAhmadFahim/CardiacRecorder/wiki/Work-Distribution)
 
 ## Final Project Video
 
