@@ -8,6 +8,7 @@
 ## Project Parts
 
 * [Work Distribution](https://github.com/SakibAhmadFahim/CardiacRecorder/wiki/Work-Distribution)
+* [UML Class Diagram](https://github.com/SakibAhmadFahim/CardiacRecorder/wiki/UML-Class-Diagram)
 
 ## Final Project Video
 
