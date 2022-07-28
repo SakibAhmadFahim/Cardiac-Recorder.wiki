@@ -10,9 +10,6 @@
 * [UML Class Diagram](https://github.com/SakibAhmadFahim/CardiacRecorder/wiki/UML-Class-Diagram)
 * [Work Distribution](https://github.com/SakibAhmadFahim/CardiacRecorder/wiki/Work-Distribution)
 
-## Final Project Video
-
-
 
 
 
