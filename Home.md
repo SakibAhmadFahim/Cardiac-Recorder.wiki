@@ -8,9 +8,6 @@
 * [About Project](https://github.com/SakibAhmadFahim/CardiacRecorder/edit/main/README.md)
 * [Product Backlog](https://github.com/users/SakibAhmadFahim/projects/1)
 * [UML Class Diagram](https://github.com/SakibAhmadFahim/CardiacRecorder/wiki/UML-Class-Diagram)
-* [User Interface Mock Up](https://github.com/SakibAhmadFahim/CardiacRecorder/wiki/User-Interface-Mock-Up-Page)
-* [Story Board Sequence](https://github.com/SakibAhmadFahim/CardiacRecorder/wiki/Story-Board-Sequence)
-* [Java Docs](https://github.com/SakibAhmadFahim/CardiacRecorder/wiki/JavaDoc)
 * [Work Distribution](https://github.com/SakibAhmadFahim/CardiacRecorder/wiki/Work-Distribution)
 
 
