@@ -1,4 +1,4 @@
-## Sakib Ahmad Fahim
+## Rashedul Ghani (Roll - 1807091)
 
 * Contributed to the UI Design
 
@@ -32,7 +32,7 @@
 
 * Has created, edited and merged final app demonstration video, testing videoes
 
-## Rashedul Ghani
+## Sakib Ahmad Fahim (Roll - 1807096)
 
 * Created project on android studio
 
