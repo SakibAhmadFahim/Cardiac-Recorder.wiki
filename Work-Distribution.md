@@ -1,16 +1,12 @@
 ## Rashedul Ghani (Roll - 1807091)
 
-* Contributed to the UI Design
+* Created UI Designs
 
-* Created UML Class Diagram
+* Contributed to To-do list
 
 * Contributed in User Interface Mock up
 
 * Created Story Board Sequence
-
-* Created and worked on the Wiki pages
-
-* Created a To-do list
 
 * Worked on README.md file
 
@@ -26,21 +22,24 @@
 
 * Created fragment_history_page.xml
 
-* Has conducted UI testing for splashscreenActivity
-
-* Has conducted UI testing for MainActivity, Measure Activity, History Activity
-
 * Has created, edited and merged final app demonstration video, testing videoes
+
+* Unit testing & UI testing
+
 
 ## Sakib Ahmad Fahim (Roll - 1807096)
 
+* Contributed to the UI Design
+
 * Created project on android studio
 
-* Created UI Designs
+* Created UML Class Diagram
 
 * Created User Interface Mock up
 
-* Contributed to To-do list
+* Created a To-do list
+
+* Created and worked on the Wiki pages
 
 * Contributed in implementing application design
 
@@ -54,4 +53,8 @@
 
 * Implemented Create Record Class & UI design
 
-* Unit testing & UI testing
+* Has conducted UI testing for splashscreenActivity
+
+* Has conducted UI testing for MainActivity, Measure Activity, History Activity
+
+
