@@ -6,8 +6,6 @@
 
 * Contributed in User Interface Mock up
 
-* Created Story Board Sequence
-
 * Worked on README.md file
 
 * Contributed in implementing application design
@@ -16,15 +14,19 @@
 
 * Created Adapter Class for fragment viewpager
 
-* Created database HistoryPage Activity.java
+* Created database MyDatabaseHelperActivity.java
 
-* Created customlistlayout.xml for data load
+* Created CustomAdapter.xml for data load and CustomAdapter.java
 
-* Created fragment_history_page.xml
+* Created RecordFragment.xml and RecordFragment.java
+
+* Created DetailsActivity.xml and DetailsActivity.java
+
+* Created UpdateActivity.xml and UpdateActivity.java
 
 * Has created, edited and merged final app demonstration video, testing videoes
 
-* Unit testing & UI testing
+* Database Unit testing & addRecord, deleteRocord, UpdateRecord UI testing
 
 
 ## Sakib Ahmad Fahim (Roll - 1807096)
@@ -32,6 +34,8 @@
 * Contributed to the UI Design
 
 * Created project on android studio
+
+* Created Story Board Sequence
 
 * Created UML Class Diagram
 
@@ -45,16 +49,13 @@
 
 * Created SplashScreenActivity.xml and Splash Screen Activity.java
 
-* Created MainActivity.xml and activity_main.xml in android studio
+* Created HomeActivity.java and activity_Home.xml in android studio
 
-* Created MeasureActivity.xml and createRecord.xml
+* Created HomeFragment.xml and HomeFragment.java
 
-* Created MeasureActivity.java
-
-* Implemented Create Record Class & UI design
+* Created ProfileFragment.xml and ProfileFragment.java
 
 * Has conducted UI testing for splashscreenActivity
 
-* Has conducted UI testing for MainActivity, Measure Activity, History Activity
 
 
